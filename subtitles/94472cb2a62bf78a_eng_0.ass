@@ -1,0 +1,360 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.57,0:01:27.97,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:28.05,0:01:30.29,Default,,0,0,0,,Darkar turned Bloom towards evil,
+Dialogue: 0,0:01:30.37,0:01:31.73,Default,,0,0,0,,as Sky and the Specialists
+Dialogue: 0,0:01:31.81,0:01:34.85,Default,,0,0,0,,fought a great battle\Nagainst his evil monsters.
+Dialogue: 0,0:01:34.93,0:01:38.53,Default,,0,0,0,,After many tearful farewells between\Nthe fairies and Specialists,
+Dialogue: 0,0:01:38.61,0:01:41.81,Default,,0,0,0,,Stella and the others\Nentered the citadel.
+Dialogue: 0,0:01:41.89,0:01:44.25,Default,,0,0,0,,Inside, they are cut off\Nby a new monster
+Dialogue: 0,0:01:44.33,0:01:46.49,Default,,0,0,0,,- Darkar's last line of defense.
+Dialogue: 0,0:01:55.93,0:01:57.57,Default,,0,0,0,,Lady Griffin! Are you all right?
+Dialogue: 0,0:01:57.65,0:01:58.65,Default,,0,0,0,,Fine.
+Dialogue: 0,0:01:58.73,0:02:01.21,Default,,0,0,0,,Hurry, girls! You've got to go!
+Dialogue: 0,0:02:01.29,0:02:03.21,Default,,0,0,0,,We've got to leave now\Nor we'll be too late.
+Dialogue: 0,0:02:03.29,0:02:04.77,Default,,0,0,0,,Our future is at stake!
+Dialogue: 0,0:02:12.37,0:02:14.37,Default,,0,0,0,,I've got your number!
+Dialogue: 0,0:02:14.45,0:02:18.29,Default,,0,0,0,,Argh! Huh. Ahh
+Dialogue: 0,0:02:18.37,0:02:19.93,Default,,0,0,0,,ROARING AND FIGHTING
+Dialogue: 0,0:02:20.01,0:02:23.09,Default,,0,0,0,,All these monsters are doing is\Nwasting our time.
+Dialogue: 0,0:02:23.17,0:02:24.17,Default,,0,0,0,,GROWLING AND ROARING
+Dialogue: 0,0:02:24.25,0:02:25.49,Default,,0,0,0,,Woah! Oof!
+Dialogue: 0,0:02:29.29,0:02:30.33,Default,,0,0,0,,HELIA GASPS
+Dialogue: 0,0:02:34.41,0:02:35.57,Default,,0,0,0,,Huh!
+Dialogue: 0,0:02:37.41,0:02:39.37,Default,,0,0,0,,Helia's right.\NThese remnants are no threat.
+Dialogue: 0,0:02:39.45,0:02:41.69,Default,,0,0,0,,Let's get out of here and\Ncatch up with the girls.
+Dialogue: 0,0:02:41.77,0:02:43.13,Default,,0,0,0,,They might be in trouble.
+Dialogue: 0,0:02:43.21,0:02:45.57,Default,,0,0,0,,TIMMY: Sky, there's a ship\Nat the end of the cavern...
+Dialogue: 0,0:02:45.65,0:02:47.81,Default,,0,0,0,,and it's one of ours!
+Dialogue: 0,0:02:47.89,0:02:50.05,Default,,0,0,0,,DARKAR: Everything is set.
+Dialogue: 0,0:02:50.13,0:02:53.13,Default,,0,0,0,,It is now time to begin the ritual.
+Dialogue: 0,0:02:54.89,0:02:56.17,Default,,0,0,0,,BOTH LAUGH EVILLY
+Dialogue: 0,0:02:59.21,0:03:01.05,Default,,0,0,0,,PANTING
+Dialogue: 0,0:03:02.61,0:03:04.05,Default,,0,0,0,,LAYLA: We've got company!
+Dialogue: 0,0:03:04.13,0:03:05.65,Default,,0,0,0,,No matter how often I see them,
+Dialogue: 0,0:03:05.73,0:03:07.33,Default,,0,0,0,,they don't get any easier\Nto look at.
+Dialogue: 0,0:03:07.41,0:03:08.77,Default,,0,0,0,,- Let's use the Charmix.\N- No.
+Dialogue: 0,0:03:08.85,0:03:10.09,Default,,0,0,0,,Why? What's wrong, Tecna?
+Dialogue: 0,0:03:10.17,0:03:11.89,Default,,0,0,0,,If we keep using our Charmix,
+Dialogue: 0,0:03:11.97,0:03:15.01,Default,,0,0,0,,we won't have any power left\Nwhen we get to Darkar.
+Dialogue: 0,0:03:15.09,0:03:17.77,Default,,0,0,0,,She's right. We can only use it\Nfor so long. So, what now?
+Dialogue: 0,0:03:18.81,0:03:20.65,Default,,0,0,0,,I'm gonna stay behind\Nand take care of them.
+Dialogue: 0,0:03:20.73,0:03:21.97,Default,,0,0,0,,You guys go ahead.
+Dialogue: 0,0:03:22.05,0:03:23.41,Default,,0,0,0,,SNARLING
+Dialogue: 0,0:03:23.49,0:03:24.93,Default,,0,0,0,,But, you alone?
+Dialogue: 0,0:03:25.01,0:03:26.65,Default,,0,0,0,,Brains over brawn!
+Dialogue: 0,0:03:26.73,0:03:27.77,Default,,0,0,0,,GROWLING
+Dialogue: 0,0:03:27.85,0:03:30.05,Default,,0,0,0,,It's the logical thing to do,\Nbelieve me!
+Dialogue: 0,0:03:30.13,0:03:32.61,Default,,0,0,0,,Tecna, you be careful,\Nall right?
+Dialogue: 0,0:03:32.69,0:03:35.29,Default,,0,0,0,,I'll connect with the Specialists\Nand catch up with you soon.
+Dialogue: 0,0:03:35.37,0:03:36.45,Default,,0,0,0,,Don't worry about me.
+Dialogue: 0,0:03:36.53,0:03:37.73,Default,,0,0,0,,I got your back, Tecna.
+Dialogue: 0,0:03:37.81,0:03:39.41,Default,,0,0,0,,SNARLING
+Dialogue: 0,0:03:39.49,0:03:41.01,Default,,0,0,0,,Okay, Tecna, good luck!
+Dialogue: 0,0:03:42.05,0:03:46.13,Default,,0,0,0,,Right. Digit, it's up to us!\NTecna transform...Charmix!
+Dialogue: 0,0:03:57.81,0:03:58.97,Default,,0,0,0,,TECNA GRUNTS WITH EFFORT
+Dialogue: 0,0:03:59.05,0:04:00.05,Default,,0,0,0,,THE MONSTERS GULP
+Dialogue: 0,0:04:13.25,0:04:16.33,Default,,0,0,0,,Now, Bloom. Begin the chant of\NPower!
+Dialogue: 0,0:04:19.13,0:04:22.53,Default,,0,0,0,,Descend, beatus fortis subvertio!\NBeatus fortis...
+Dialogue: 0,0:04:22.61,0:04:24.29,Default,,0,0,0,,That's it. Keep going!
+Dialogue: 0,0:04:26.65,0:04:28.21,Default,,0,0,0,,ROARING
+Dialogue: 0,0:04:28.29,0:04:29.49,Default,,0,0,0,,Up-p ahead!
+Dialogue: 0,0:04:29.57,0:04:32.33,Default,,0,0,0,,T-to reach-ch Bloom,\Nwe have to go th-th-through there!
+Dialogue: 0,0:04:32.41,0:04:34.45,Default,,0,0,0,,More monsters! This is getting old.
+Dialogue: 0,0:04:34.53,0:04:35.53,Default,,0,0,0,,So, what now?
+Dialogue: 0,0:04:35.61,0:04:37.17,Default,,0,0,0,,I'll stay behind\Nand slow them down!
+Dialogue: 0,0:04:37.25,0:04:38.61,Default,,0,0,0,,- Me too!\N- No, Flora.
+Dialogue: 0,0:04:38.69,0:04:40.09,Default,,0,0,0,,Let me stay here with Musa.
+Dialogue: 0,0:04:40.17,0:04:43.21,Default,,0,0,0,,Layla, you're the only one here\Nwho's fought Darkar before.
+Dialogue: 0,0:04:43.29,0:04:47.41,Default,,0,0,0,,And Stella, your power is the most\Neffective against the Shadow forces.
+Dialogue: 0,0:04:47.49,0:04:49.85,Default,,0,0,0,,You two get to Bloom.\NIt only makes sense.
+Dialogue: 0,0:04:51.09,0:04:53.73,Default,,0,0,0,,Girls, we will not let you down.
+Dialogue: 0,0:04:53.81,0:04:56.69,Default,,0,0,0,,You go on with them, Chatta,\Nand take care of Lockette.
+Dialogue: 0,0:04:56.77,0:04:58.33,Default,,0,0,0,,CHATTA SOBS
+Dialogue: 0,0:04:58.41,0:05:00.01,Default,,0,0,0,,Come on! Let's move!
+Dialogue: 0,0:05:02.81,0:05:05.17,Default,,0,0,0,,Ladies, shall we\Ngive our friends some cover?
+Dialogue: 0,0:05:07.17,0:05:08.57,Default,,0,0,0,,These guys are toast!
+Dialogue: 0,0:05:08.65,0:05:09.77,Default,,0,0,0,,Let's do this quickly!
+Dialogue: 0,0:05:10.93,0:05:12.25,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:05:15.73,0:05:16.77,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:05:22.97,0:05:24.89,Default,,0,0,0,,LOW GROWLING
+Dialogue: 0,0:05:24.97,0:05:26.49,Default,,0,0,0,,Power of seasons!
+Dialogue: 0,0:05:26.57,0:05:27.85,Default,,0,0,0,,Sound barrier!
+Dialogue: 0,0:05:29.85,0:05:32.81,Default,,0,0,0,,I'm worried. Do you think Tecna\Nand the Specialists will find us?
+Dialogue: 0,0:05:32.89,0:05:35.13,Default,,0,0,0,,How could they not!\NWith the racket you're making!
+Dialogue: 0,0:05:35.21,0:05:38.89,Default,,0,0,0,,They will. I've gotten very good at\Npassing on messages to Helia.
+Dialogue: 0,0:05:40.57,0:05:43.21,Default,,0,0,0,,- This must be the place.\N- Now what?
+Dialogue: 0,0:05:43.29,0:05:45.73,Default,,0,0,0,,This is where the Codex pixies\Ncome into play.
+Dialogue: 0,0:05:45.81,0:05:49.25,Default,,0,0,0,,That's right. We'll reopen the\Nportal so you two can follow Darkar.
+Dialogue: 0,0:05:49.33,0:05:51.85,Default,,0,0,0,,How? We haven't got the Codex!
+Dialogue: 0,0:05:51.93,0:05:53.69,Default,,0,0,0,,Oh, yes we do!
+Dialogue: 0,0:05:53.77,0:05:55.05,Default,,0,0,0,,- Hmph?\N- Huh?
+Dialogue: 0,0:05:55.13,0:05:58.33,Default,,0,0,0,,Faragonda had us make copies of it,\Njust in case.
+Dialogue: 0,0:05:58.41,0:06:01.13,Default,,0,0,0,,All right, Lord Darkar, here we\Ncome!
+Dialogue: 0,0:06:03.65,0:06:05.09,Default,,0,0,0,,Come on, let's join the others.
+Dialogue: 0,0:06:05.17,0:06:06.69,Default,,0,0,0,,- TIMMY: Tecna!\N- Huh?
+Dialogue: 0,0:06:06.77,0:06:08.37,Default,,0,0,0,,Hey, Tecna, are you okay?
+Dialogue: 0,0:06:08.45,0:06:10.21,Default,,0,0,0,,We're running out of time to find\NBloom.
+Dialogue: 0,0:06:10.29,0:06:11.61,Default,,0,0,0,,Where did everybody else go?
+Dialogue: 0,0:06:11.69,0:06:13.25,Default,,0,0,0,,BOTH: Hang on, let me track them.
+Dialogue: 0,0:06:13.33,0:06:15.41,Default,,0,0,0,,There's no need to waste your\Nenergy.
+Dialogue: 0,0:06:15.49,0:06:16.61,Default,,0,0,0,,- Huh?\N- Hm?
+Dialogue: 0,0:06:16.69,0:06:18.33,Default,,0,0,0,,Why? What's up, Helia?
+Dialogue: 0,0:06:21.69,0:06:22.89,Default,,0,0,0,,- Huh?\N- Huh?
+Dialogue: 0,0:06:27.29,0:06:29.09,Default,,0,0,0,,Cute! Did you teach Flora that?
+Dialogue: 0,0:06:29.17,0:06:30.53,Default,,0,0,0,,We'd better follow it.
+Dialogue: 0,0:06:37.37,0:06:39.93,Default,,0,0,0,,Behold the Codex cypher!
+Dialogue: 0,0:06:40.01,0:06:41.41,Default,,0,0,0,,W-what is it?
+Dialogue: 0,0:06:41.49,0:06:44.41,Default,,0,0,0,,A cypher is like a puzzle,\Nor a riddle.
+Dialogue: 0,0:06:44.49,0:06:47.25,Default,,0,0,0,,Oh no! A puzzle is\Nthe last thing we need!
+Dialogue: 0,0:06:47.33,0:06:49.05,Default,,0,0,0,,We have to solve this?
+Dialogue: 0,0:06:49.13,0:06:51.97,Default,,0,0,0,,It looks so complicated.\NHow are we gonna do this?
+Dialogue: 0,0:06:53.33,0:06:55.09,Default,,0,0,0,,Oh! Are those colours off or what?
+Dialogue: 0,0:06:55.17,0:06:56.97,Default,,0,0,0,,We need Tecna with her computer.
+Dialogue: 0,0:06:57.05,0:06:58.49,Default,,0,0,0,,Or Musa!\NShe's good at puzzles.
+Dialogue: 0,0:06:58.57,0:07:01.33,Default,,0,0,0,,And even Flora could...Huh?
+Dialogue: 0,0:07:02.33,0:07:04.21,Default,,0,0,0,,Stella! What are you doing?
+Dialogue: 0,0:07:04.29,0:07:06.21,Default,,0,0,0,,It's just that the colours\Nwere clashing,
+Dialogue: 0,0:07:06.29,0:07:08.37,Default,,0,0,0,,so I moved them around\Na little bit and...Huh?
+Dialogue: 0,0:07:08.45,0:07:10.45,Default,,0,0,0,,She solved it!
+Dialogue: 0,0:07:10.53,0:07:11.53,Default,,0,0,0,,She what?
+Dialogue: 0,0:07:11.61,0:07:14.45,Default,,0,0,0,,ALL GASP
+Dialogue: 0,0:07:14.53,0:07:17.29,Default,,0,0,0,,It's a complex colour spectrum\Nanalysis problem.
+Dialogue: 0,0:07:17.37,0:07:19.65,Default,,0,0,0,,No one's ever solved it\Nso fast before!
+Dialogue: 0,0:07:19.73,0:07:22.41,Default,,0,0,0,,See? Fashion sense is\Na vital skill after all!
+Dialogue: 0,0:07:22.49,0:07:24.93,Default,,0,0,0,,- Huh?\N- Oh!
+Dialogue: 0,0:07:25.01,0:07:27.29,Default,,0,0,0,,Oh. Uh, what's wrong?
+Dialogue: 0,0:07:27.37,0:07:28.85,Default,,0,0,0,,The portal is unstable.
+Dialogue: 0,0:07:28.93,0:07:31.01,Default,,0,0,0,,Darkar must've left behind\Nsome kind of trap.
+Dialogue: 0,0:07:31.09,0:07:32.25,Default,,0,0,0,,Come on!
+Dialogue: 0,0:07:35.13,0:07:37.73,Default,,0,0,0,,Look!\NThey're holding the portal open.
+Dialogue: 0,0:07:37.81,0:07:39.17,Default,,0,0,0,,But they need help, hurry!
+Dialogue: 0,0:07:39.25,0:07:41.93,Default,,0,0,0,,We'll go ahead.\NYou four help the Codex Pixies.
+Dialogue: 0,0:07:42.01,0:07:43.53,Default,,0,0,0,,Speed is of the essence!
+Dialogue: 0,0:07:45.73,0:07:47.17,Default,,0,0,0,,Beatus fortis subvertio.
+Dialogue: 0,0:07:47.25,0:07:51.57,Default,,0,0,0,,- Beatus fortis...\N- Yes! We are nearly there!
+Dialogue: 0,0:07:53.57,0:07:55.01,Default,,0,0,0,,What the..?
+Dialogue: 0,0:07:55.09,0:07:56.81,Default,,0,0,0,,LAYLA: Plasma warp!
+Dialogue: 0,0:07:56.89,0:07:58.33,Default,,0,0,0,,Solar pearls!
+Dialogue: 0,0:08:09.89,0:08:12.73,Default,,0,0,0,,Start the chant over.\NI'll take care of them.
+Dialogue: 0,0:08:13.89,0:08:16.01,Default,,0,0,0,,No, Bloom! Don't do it!
+Dialogue: 0,0:08:16.09,0:08:18.53,Default,,0,0,0,,Listen to us, Bloom.\NWe're your best friends!
+Dialogue: 0,0:08:20.57,0:08:23.33,Default,,0,0,0,,She doesn't care to listen to you.
+Dialogue: 0,0:08:23.41,0:08:26.21,Default,,0,0,0,,Get out of our way, Lord "Dork-ar!"
+Dialogue: 0,0:08:26.29,0:08:29.97,Default,,0,0,0,,It's useless to try and attack me,\Nas you should know!
+Dialogue: 0,0:08:30.05,0:08:32.41,Default,,0,0,0,,Things change! Stella!
+Dialogue: 0,0:08:33.45,0:08:34.53,Default,,0,0,0,,Convergence magic.
+Dialogue: 0,0:08:34.61,0:08:35.77,Default,,0,0,0,,You start us of.
+Dialogue: 0,0:08:37.93,0:08:39.33,Default,,0,0,0,,Pathetic.
+Dialogue: 0,0:08:42.09,0:08:44.57,Default,,0,0,0,,Huh. Layla, Charmix mode. Let's go!
+Dialogue: 0,0:08:46.21,0:08:47.29,Default,,0,0,0,,Charmix.
+Dialogue: 0,0:08:50.33,0:08:52.05,Default,,0,0,0,,Charmix.
+Dialogue: 0,0:08:58.37,0:09:00.65,Default,,0,0,0,,What was that?
+Dialogue: 0,0:09:00.73,0:09:02.21,Default,,0,0,0,,Reflecting mirrors!
+Dialogue: 0,0:09:02.29,0:09:04.65,Default,,0,0,0,,Irridescent blades!
+Dialogue: 0,0:09:05.89,0:09:08.33,Default,,0,0,0,,BOTH: Now, together...
+Dialogue: 0,0:09:08.41,0:09:10.17,Default,,0,0,0,,THEY GRUNT WITH EFFORT
+Dialogue: 0,0:09:16.09,0:09:17.41,Default,,0,0,0,,I hear someone coming.
+Dialogue: 0,0:09:19.17,0:09:21.73,Default,,0,0,0,,Hmm? Hey! Has anyone see Lockette?
+Dialogue: 0,0:09:23.45,0:09:24.69,Default,,0,0,0,,He's gone.
+Dialogue: 0,0:09:24.77,0:09:26.01,Default,,0,0,0,,Hey! Maybe we got him!
+Dialogue: 0,0:09:26.09,0:09:28.29,Default,,0,0,0,,Yeah, maybe. Come on!\NLet's go get Bloom.
+Dialogue: 0,0:09:31.49,0:09:34.85,Default,,0,0,0,,Beatus fortis subvertio.
+Dialogue: 0,0:09:34.93,0:09:36.53,Default,,0,0,0,,EVIL CHUCKLE
+Dialogue: 0,0:09:36.61,0:09:39.09,Default,,0,0,0,,Bloom, can you...Aah! Huh, argh!
+Dialogue: 0,0:09:42.65,0:09:44.13,Default,,0,0,0,,Ahh! Argh!
+Dialogue: 0,0:09:44.21,0:09:45.57,Default,,0,0,0,,I can't move.
+Dialogue: 0,0:09:45.65,0:09:47.73,Default,,0,0,0,,This has got to be\Nthe grossest batch
+Dialogue: 0,0:09:47.81,0:09:49.41,Default,,0,0,0,,of shadow tar ever!
+Dialogue: 0,0:09:50.97,0:09:53.61,Default,,0,0,0,,Bloom, this is all I can do for you.
+Dialogue: 0,0:09:53.69,0:09:55.13,Default,,0,0,0,,LAYLA: Lockette, no!
+Dialogue: 0,0:09:58.97,0:10:00.17,Default,,0,0,0,,No!
+Dialogue: 0,0:10:00.25,0:10:01.53,Default,,0,0,0,,- Don't you dare!\N- What?
+Dialogue: 0,0:10:01.61,0:10:03.73,Default,,0,0,0,,- Brandon!\N- Paws off, Darkar!
+Dialogue: 0,0:10:05.53,0:10:07.65,Default,,0,0,0,,TECNA: You guys okay?
+Dialogue: 0,0:10:07.73,0:10:10.61,Default,,0,0,0,,Everybody, we must focus\Non helping Bloom.
+Dialogue: 0,0:10:11.61,0:10:15.25,Default,,0,0,0,,Fools!\NI have no time for these games.
+Dialogue: 0,0:10:17.53,0:10:20.57,Default,,0,0,0,,SKY: Huh, argh. I can't move!
+Dialogue: 0,0:10:23.33,0:10:26.05,Default,,0,0,0,,And now,\NI'll finish you off all at once.
+Dialogue: 0,0:10:27.41,0:10:29.53,Default,,0,0,0,,BOTH: Phalanx vene!
+Dialogue: 0,0:10:35.85,0:10:37.01,Default,,0,0,0,,Come here, you!
+Dialogue: 0,0:10:39.69,0:10:40.69,Default,,0,0,0,,Come on!
+Dialogue: 0,0:10:51.57,0:10:53.17,Default,,0,0,0,,Magic is useless!
+Dialogue: 0,0:10:54.97,0:10:57.53,Default,,0,0,0,,Faragonda, I've wrestled dragons\Nstronger than this.
+Dialogue: 0,0:10:57.61,0:10:59.01,Default,,0,0,0,,Just watch out for its axe!
+Dialogue: 0,0:11:05.49,0:11:07.77,Default,,0,0,0,,Strength of the ancient titans!
+Dialogue: 0,0:11:07.85,0:11:09.41,Default,,0,0,0,,Speed of the cheetah!
+Dialogue: 0,0:11:25.45,0:11:27.41,Default,,0,0,0,,Now, get it!
+Dialogue: 0,0:11:27.49,0:11:30.37,Default,,0,0,0,,FARAGONDA AND GRIFFIN:\NPhalanx vene!
+Dialogue: 0,0:11:32.21,0:11:34.57,Default,,0,0,0,,Now, that was a workout.
+Dialogue: 0,0:11:34.65,0:11:36.25,Default,,0,0,0,,Let's go check on our students.
+Dialogue: 0,0:11:36.33,0:11:37.81,Default,,0,0,0,,They might need our help.
+Dialogue: 0,0:11:39.57,0:11:43.21,Default,,0,0,0,,MUSA AND FORA:\NConvergence! Floracoustic barrier!
+Dialogue: 0,0:11:44.21,0:11:46.69,Default,,0,0,0,,FLORA: Yes! We did it!
+Dialogue: 0,0:11:46.77,0:11:51.21,Default,,0,0,0,,Beatus fortis subvertio.
+Dialogue: 0,0:11:51.29,0:11:52.33,Default,,0,0,0,,Flora!
+Dialogue: 0,0:11:52.41,0:11:54.05,Default,,0,0,0,,I'm still here, Darkar!
+Dialogue: 0,0:11:54.13,0:11:57.49,Default,,0,0,0,,Then, you will be the first\Nto meet your end.
+Dialogue: 0,0:11:58.57,0:11:59.93,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:12:01.81,0:12:03.01,Default,,0,0,0,,Riven!
+Dialogue: 0,0:12:03.09,0:12:04.17,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:12:04.25,0:12:07.17,Default,,0,0,0,,You pitiful creatures\Nnever stood a chance!
+Dialogue: 0,0:12:07.25,0:12:10.57,Default,,0,0,0,,Beatus fortis subvertio...
+Dialogue: 0,0:12:10.65,0:12:14.81,Default,,0,0,0,,EVIL CACKLING
+Dialogue: 0,0:12:14.89,0:12:16.33,Default,,0,0,0,,Bloom. Keep chanting!
+Dialogue: 0,0:12:25.57,0:12:27.45,Default,,0,0,0,,What kind of creatures is that?
+Dialogue: 0,0:12:27.53,0:12:29.37,Default,,0,0,0,,Well, judging by that magic...
+Dialogue: 0,0:12:29.45,0:12:30.77,Default,,0,0,0,,...It's the Trix!
+Dialogue: 0,0:12:30.85,0:12:32.21,Default,,0,0,0,,By the looks of things,
+Dialogue: 0,0:12:32.29,0:12:35.53,Default,,0,0,0,,I'd say they've learned\Nto cooperate in a super-creepy way!
+Dialogue: 0,0:12:35.61,0:12:37.85,Default,,0,0,0,,But, why would the Trix\Nbe helping us?
+Dialogue: 0,0:12:37.93,0:12:39.73,Default,,0,0,0,,They'd never do that on purpose.
+Dialogue: 0,0:12:39.81,0:12:43.13,Default,,0,0,0,,The only logical explanation is,\Nthey hate Darkar more than us!
+Dialogue: 0,0:12:50.77,0:12:52.85,Default,,0,0,0,,Riven! Riven, can you hear me?
+Dialogue: 0,0:12:56.49,0:12:58.13,Default,,0,0,0,,Riven...
+Dialogue: 0,0:12:58.21,0:13:00.41,Default,,0,0,0,,Mu...sa...
+Dialogue: 0,0:13:02.25,0:13:04.65,Default,,0,0,0,,TRIX: Taste our hate! Our anger!
+Dialogue: 0,0:13:04.73,0:13:08.17,Default,,0,0,0,,Our bitterness and our revenge!
+Dialogue: 0,0:13:08.25,0:13:13.17,Default,,0,0,0,,Beatus fortis subvertio. Relix!
+Dialogue: 0,0:13:13.25,0:13:15.73,Default,,0,0,0,,No, Bloom, don't!
+Dialogue: 0,0:13:15.81,0:13:17.17,Default,,0,0,0,,Yes! The power!
+Dialogue: 0,0:13:22.21,0:13:25.05,Default,,0,0,0,,Argh...No!
+Dialogue: 0,0:13:39.69,0:13:41.61,Default,,0,0,0,,No, Bloom!
+Dialogue: 0,0:13:44.17,0:13:45.37,Default,,0,0,0,,BOTH: Bloom!
+Dialogue: 0,0:13:45.45,0:13:49.73,Default,,0,0,0,,The battle is over...And I have won.
+Dialogue: 0,0:13:49.81,0:13:50.81,Default,,0,0,0,,Sky!
+Dialogue: 0,0:13:50.89,0:13:53.17,Default,,0,0,0,,I know, Lockette.\NYou did everything you could.
+Dialogue: 0,0:13:53.25,0:13:55.65,Default,,0,0,0,,I'll try and give it one last shot.
+Dialogue: 0,0:14:00.25,0:14:01.41,Default,,0,0,0,,Sky...
+Dialogue: 0,0:14:07.45,0:14:08.89,Default,,0,0,0,,Bloom...
+Dialogue: 0,0:14:08.97,0:14:10.41,Default,,0,0,0,,Mwah haha!
+Dialogue: 0,0:14:10.49,0:14:14.05,Default,,0,0,0,,You think you can\Nbring her back to the light?
+Dialogue: 0,0:14:14.13,0:14:16.69,Default,,0,0,0,,Bloom, can you hear me?
+Dialogue: 0,0:14:16.77,0:14:18.53,Default,,0,0,0,,It's Sky.
+Dialogue: 0,0:14:18.61,0:14:20.01,Default,,0,0,0,,Your Sky.
+Dialogue: 0,0:14:22.61,0:14:24.73,Default,,0,0,0,,Bloom, listen to me.
+Dialogue: 0,0:14:26.37,0:14:28.05,Default,,0,0,0,,You have to wake up!
+Dialogue: 0,0:14:29.41,0:14:30.97,Default,,0,0,0,,That day that you saved my life,
+Dialogue: 0,0:14:31.05,0:14:33.33,Default,,0,0,0,,I...I wanted to\Ntell you my feelings.
+Dialogue: 0,0:14:33.41,0:14:35.69,Default,,0,0,0,,You're pathetic.
+Dialogue: 0,0:14:35.77,0:14:38.89,Default,,0,0,0,,And then,\NI made a promise to myself,
+Dialogue: 0,0:14:38.97,0:14:41.69,Default,,0,0,0,,that one day, I'd save you.
+Dialogue: 0,0:14:41.77,0:14:44.97,Default,,0,0,0,,But, I'm sorry.\NThere's nothing I can do.
+Dialogue: 0,0:14:46.05,0:14:49.01,Default,,0,0,0,,Maybe...The only thing\NI wanted, really,
+Dialogue: 0,0:14:49.09,0:14:51.01,Default,,0,0,0,,was to spend more time with you,
+Dialogue: 0,0:14:51.09,0:14:55.17,Default,,0,0,0,,because I care more about you\Nthan anyone else in the world.
+Dialogue: 0,0:14:55.25,0:14:57.57,Default,,0,0,0,,Please, Bloom. Please.
+Dialogue: 0,0:15:09.69,0:15:11.41,Default,,0,0,0,,Sky!
+Dialogue: 0,0:15:12.77,0:15:14.89,Default,,0,0,0,,What useless efforts!
+Dialogue: 0,0:15:14.97,0:15:16.73,Default,,0,0,0,,No! it didn't work!
+Dialogue: 0,0:15:18.37,0:15:22.61,Default,,0,0,0,,At long last, the sweet taste...
+Dialogue: 0,0:15:22.69,0:15:24.89,Default,,0,0,0,,...Wh-what?
+Dialogue: 0,0:15:24.97,0:15:28.53,Default,,0,0,0,,What's happening? Argh!
+Dialogue: 0,0:15:45.61,0:15:49.09,Default,,0,0,0,,BLOOM STRAINS WITH EFFORT
+Dialogue: 0,0:15:56.01,0:15:57.25,Default,,0,0,0,,What's this?
+Dialogue: 0,0:15:58.37,0:16:00.93,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:16:01.01,0:16:03.13,Default,,0,0,0,,I can feel Bloom's heart.
+Dialogue: 0,0:16:03.21,0:16:07.93,Default,,0,0,0,,No! it cannot be! It's impossible!
+Dialogue: 0,0:16:08.01,0:16:10.37,Default,,0,0,0,,It's Bloom's healing power!
+Dialogue: 0,0:16:10.45,0:16:12.81,Default,,0,0,0,,Look at that!\NShe's using it on herself.
+Dialogue: 0,0:16:12.89,0:16:14.81,Default,,0,0,0,,And on us as well.
+Dialogue: 0,0:16:27.73,0:16:31.49,Default,,0,0,0,,No! For this, you will suffer!
+Dialogue: 0,0:16:31.57,0:16:35.97,Default,,0,0,0,,Darkar, the Phoenix will never,\Never, rise from my Dragon Flames.
+Dialogue: 0,0:16:38.93,0:16:41.13,Default,,0,0,0,,- Bloom!\N- Sky!
+Dialogue: 0,0:16:42.57,0:16:43.81,Default,,0,0,0,,Bloom's back!
+Dialogue: 0,0:16:43.89,0:16:45.89,Default,,0,0,0,,And in better shape than ever!
+Dialogue: 0,0:16:45.97,0:16:47.93,Default,,0,0,0,,TIMMY: Yeah! All right!\NGood to have you back!
+Dialogue: 0,0:16:53.93,0:16:55.93,Default,,0,0,0,,Boys! Get in formation!
+Dialogue: 0,0:16:56.01,0:16:57.49,Default,,0,0,0,,ALL BOYS: Yes, sir!
+Dialogue: 0,0:16:57.57,0:17:00.65,Default,,0,0,0,,I'll send you all to oblivion!
+Dialogue: 0,0:17:03.49,0:17:05.73,Default,,0,0,0,,Argh!
+Dialogue: 0,0:17:05.81,0:17:08.33,Default,,0,0,0,,I like the look of this!\NYeah, now we're talking!
+Dialogue: 0,0:17:10.73,0:17:13.77,Default,,0,0,0,,Bloom, we tried convergence magic\Nbut it didn't work.
+Dialogue: 0,0:17:13.85,0:17:15.41,Default,,0,0,0,,Neither did the Charmix.
+Dialogue: 0,0:17:15.49,0:17:17.97,Default,,0,0,0,,Well, we'll have to try\Nand use both at once, then.
+Dialogue: 0,0:17:18.05,0:17:20.53,Default,,0,0,0,,I'll absorb your new powers!
+Dialogue: 0,0:17:20.61,0:17:22.57,Default,,0,0,0,,All right, we must protect the Winx.
+Dialogue: 0,0:17:22.65,0:17:24.05,Default,,0,0,0,,Ready, Faragonda?
+Dialogue: 0,0:17:24.13,0:17:25.57,Default,,0,0,0,,Of course, Griffin.
+Dialogue: 0,0:17:30.09,0:17:32.85,Default,,0,0,0,,Go for it! We've got you covered.
+Dialogue: 0,0:17:32.93,0:17:34.33,Default,,0,0,0,,Go on, Bloom!
+Dialogue: 0,0:17:38.25,0:17:40.37,Default,,0,0,0,,Welcome to oblivion!
+Dialogue: 0,0:17:42.25,0:17:44.33,Default,,0,0,0,,BOTH: Supernus.
+Dialogue: 0,0:17:48.73,0:17:50.49,Default,,0,0,0,,BOTH: Casteel.
+Dialogue: 0,0:17:50.57,0:17:51.57,Default,,0,0,0,,LAYLA: Our turn.
+Dialogue: 0,0:17:51.65,0:17:55.17,Default,,0,0,0,,Convergence magic using our Charmix\Nwill be very difficult.
+Dialogue: 0,0:17:55.25,0:17:58.13,Default,,0,0,0,,It will require\Nperfect collaboration.
+Dialogue: 0,0:17:58.21,0:17:59.81,Default,,0,0,0,,Anyone got a problem with that?
+Dialogue: 0,0:17:59.89,0:18:01.01,Default,,0,0,0,,Not at all!
+Dialogue: 0,0:18:01.09,0:18:03.05,Default,,0,0,0,,Then, let's do it!
+Dialogue: 0,0:18:03.13,0:18:04.69,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:18:08.41,0:18:10.57,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:18:12.77,0:18:14.61,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:18:18.09,0:18:19.41,Default,,0,0,0,,Charmix!
+Dialogue: 0,0:18:43.81,0:18:48.01,Default,,0,0,0,,WINX: Charmix convergence,\Nharmony overload!
+Dialogue: 0,0:18:49.33,0:18:51.93,Default,,0,0,0,,Such power, it's not possible!
+Dialogue: 0,0:18:52.01,0:18:55.53,Default,,0,0,0,,No! No...Argh!
+Dialogue: 0,0:19:00.33,0:19:01.37,Default,,0,0,0,,You okay?
+Dialogue: 0,0:19:01.45,0:19:03.73,Default,,0,0,0,,Yes. And Darkar is no more.
+Dialogue: 0,0:19:03.81,0:19:05.53,Default,,0,0,0,,Everything is collapsing!
+Dialogue: 0,0:19:05.61,0:19:06.97,Default,,0,0,0,,Quick! To the ships!
+Dialogue: 0,0:19:11.25,0:19:15.77,Default,,0,0,0,,THE TRIX WAIL
+Dialogue: 0,0:19:27.77,0:19:30.89,Default,,0,0,0,,Aren't you going\Nto congratulate your fairies?
+Dialogue: 0,0:19:30.97,0:19:32.93,Default,,0,0,0,,Now is not the time\Nfor speeches, Griffin.
+Dialogue: 0,0:19:33.01,0:19:35.01,Default,,0,0,0,,Now is the time to celebrate!
+Dialogue: 0,0:19:38.29,0:19:40.65,Default,,0,0,0,,Maybe you and I together\Ncan beat her.
+Dialogue: 0,0:19:42.65,0:19:44.25,Default,,0,0,0,,DIGIT: Bring it on!
+Dialogue: 0,0:19:44.33,0:19:46.45,Default,,0,0,0,,TIMMY, TECNA AND DIGIT:\NYah! Wohoo! Yah!
+Dialogue: 0,0:19:55.41,0:19:58.49,Default,,0,0,0,,You know, for a while, I thought\NI had chosen the wrong fairy.
+Dialogue: 0,0:19:58.57,0:20:00.93,Default,,0,0,0,,Turns out she's a hopeless romantic!
+Dialogue: 0,0:20:04.05,0:20:06.13,Default,,0,0,0,,You know, Musa,\NI never would have made it
+Dialogue: 0,0:20:06.21,0:20:08.33,Default,,0,0,0,,without everyone, and especially\Nyou!
+Dialogue: 0,0:20:08.41,0:20:09.85,Default,,0,0,0,,Oh, Layla...
+Dialogue: 0,0:20:09.93,0:20:12.09,Default,,0,0,0,,We're best friends forever!
+Dialogue: 0,0:20:16.49,0:20:18.45,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:20:23.81,0:20:26.25,Default,,0,0,0,,Now, let me do something for you.
+Dialogue: 0,0:20:40.33,0:20:42.61,Default,,0,0,0,,I really don't\Nmean to speak out of turn,
+Dialogue: 0,0:20:42.69,0:20:44.93,Default,,0,0,0,,but you never did\Nhave a chance, buster!
+Dialogue: 0,0:20:45.01,0:20:46.77,Default,,0,0,0,,Chance with whom?
+Dialogue: 0,0:20:49.61,0:20:52.57,Default,,0,0,0,,Come on, Piff!\NCan't have fun if you're asleep!
+Dialogue: 0,0:20:52.65,0:20:54.13,Default,,0,0,0,,This will wake you up.
+Dialogue: 0,0:20:54.21,0:20:56.45,Default,,0,0,0,,It's called a quadruple\Ncappuccino...
+Dialogue: 0,0:20:59.25,0:21:01.17,Default,,0,0,0,,...with Extra cappuccino!
+Dialogue: 0,0:21:01.25,0:21:03.69,Default,,0,0,0,,LAYLA LAUGHS
+Dialogue: 0,0:21:20.69,0:21:21.69,Default,,0,0,0,,Bloom!
+Dialogue: 0,0:21:21.77,0:21:23.49,Default,,0,0,0,,Bloom! Where are you?
+Dialogue: 0,0:21:25.69,0:21:27.41,Default,,0,0,0,,Lockette, where's Bloom?
+Dialogue: 0,0:21:27.49,0:21:30.21,Default,,0,0,0,,I don't know.\NI can't find her either.
+Dialogue: 0,0:21:30.29,0:21:34.97,Default,,0,0,0,,Hey! Do either of you know\Nwhere the guest of honour is now?
+Dialogue: 0,0:21:35.05,0:21:36.97,Default,,0,0,0,,Where do you think, hot stuff?
+Dialogue: 0,0:21:37.05,0:21:38.61,Default,,0,0,0,,Over there!\NShe's waiting for you.
+Dialogue: 0,0:21:38.69,0:21:40.13,Default,,0,0,0,,Go for it!
+Dialogue: 0,0:21:41.73,0:21:44.41,Default,,0,0,0,,KIKO GIGGLES HYSTERICALLY
+Dialogue: 0,0:21:44.49,0:21:46.49,Default,,0,0,0,,Bloom! There you are!
+Dialogue: 0,0:21:47.73,0:21:51.77,Default,,0,0,0,,I was wondering how long it would\Ntake you to finally find me, Sky.
+Dialogue: 0,0:21:51.85,0:21:54.45,Default,,0,0,0,,I was worried\Nwhen I couldn't find you and...
+Dialogue: 0,0:21:54.53,0:21:56.13,Default,,0,0,0,,Well, it's just that...
+Dialogue: 0,0:21:56.21,0:21:59.29,Default,,0,0,0,,I know, Sky. It's okay.\NNo need to say anymore.
+Dialogue: 0,0:21:59.37,0:22:01.93,Default,,0,0,0,,What? You heard what I said\Nwhile you were in a trance?
+Dialogue: 0,0:22:10.13,0:22:11.73,Default,,0,0,0,,TIMMY: Gather round, everybody!
+Dialogue: 0,0:22:11.81,0:22:12.81,Default,,0,0,0,,Picture time!
+Dialogue: 0,0:22:12.89,0:22:14.33,Default,,0,0,0,,Come on! All together!
+Dialogue: 0,0:22:14.41,0:22:15.89,Default,,0,0,0,,Did you hear that?
+Dialogue: 0,0:22:15.97,0:22:17.89,Default,,0,0,0,,That's it. Move in a little...
+Dialogue: 0,0:22:17.97,0:22:20.25,Default,,0,0,0,,Come on! Let's go!
+Dialogue: 0,0:22:20.33,0:22:23.89,Default,,0,0,0,,Okay, the automatic release\Nis set for ten seconds.
+Dialogue: 0,0:22:23.97,0:22:25.01,Default,,0,0,0,,TECNA: Hurry up!
+Dialogue: 0,0:22:25.09,0:22:26.17,Default,,0,0,0,,BLOOM: Everyone here?
+Dialogue: 0,0:22:27.45,0:22:28.81,Default,,0,0,0,,MUSA: One more! One more!
+Dialogue: 0,0:22:30.81,0:22:33.57,Default,,0,0,0,,Mirta! Get over here!
